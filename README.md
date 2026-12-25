@@ -1,6 +1,6 @@
 # Python hacking
 
-Ejercicios de un curso de seguridad ofensiva con Python impartido por [s4vitar](https://github.com/s4vitar).
+Ejercicios del curso **Python Ofensivo** de [Hack4u](https://hack4u.io/), impartido por [s4vitar](https://github.com/s4vitar).
 
 | Carpeta | Contenido |
 | --- | --- |
