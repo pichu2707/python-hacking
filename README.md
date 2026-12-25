@@ -1,6 +1,6 @@
 # Python hacking
 
-Ejercicios y herramientas para aprender seguridad ofensiva con Python.
+Ejercicios de un curso de seguridad ofensiva con Python.
 
 | Carpeta | Contenido |
 | --- | --- |
